@@ -1,0 +1,13 @@
+PERSONAL EXPENSE REPORT
+
+Groceries | Food | $85.50
+Gas | Transportation | $45.00
+Internet | Utilities | $60.00
+
+Total expenses: $190.50
+Average expense: $63.50
+
+Spending by category:
+Food: $85.50
+Transportation: $45.00
+Utilities: $60.00
